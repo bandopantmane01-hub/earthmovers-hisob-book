@@ -1,8 +1,6 @@
-
 {
-  "versionCode": 1,
-  "versionName": "1.2.0",
-  "downloadUrl": "https://github.com/bandopantmane01-hub/jcb-poclain-hishob-book/releases/download/v1.2.0/jcbpoclainhishobbookapp-v1.0.0-11.apk",
-  "forceUpdate": false,
-  "releaseNotes": "JCB & Poclain Hisob Book (आवृत्ती 1.2.0) - ऑफलाईन हिशोब, PDF/WhatsApp पावती आणि JSON बॅकअप."
+  "versionCode": 2,
+  "versionName": "1.3.0",
+  "downloadUrl": "https://github.com/bandopantmane01-hub/jcb-poclain-hishob-book/releases/download/v1.3.0/jcbpoclainhishobbookapp-v1.3.0-12.apk",
+  "releaseNotes": "नवीन अपडेट v1.3.0: WhatsApp वर पावतीचा फोटो शेअरिंग, भाषेनुसार देवनागरी/इंग्रजी अंक, JCB साठी तास व पोकलेनसाठी मीटर रीडिंग."
 }
