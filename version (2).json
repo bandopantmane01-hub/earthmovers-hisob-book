@@ -1,0 +1,6 @@
+{
+  "versionCode": 14,
+  "versionName": "1.4.0",
+  "downloadUrl": "https://github.com/bandopantmane01-hub/earthmovers-hisob-book/releases/latest",
+  "releaseNotes": "Added Firebase Cloud Sync & Restore, 17 languages & currencies with searchable pickers, Start/End Time auto hours, Dumping/Tipper/Hyva mode, Operator & Diesel PDF/Photo/WhatsApp slips, single-page PDF print, and AdMob support."
+}
